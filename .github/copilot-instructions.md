@@ -17,17 +17,23 @@ When reviewing a pull request, check the rules below and comment only where the 
 
 ## Condition pages
 
-- Entry format: `- [Title (year)](publisher web page) · [PDF](pdf link) — *note*`. The PDF alone only when no publisher page links to it. In frontmatter the web page is `url` and the PDF is `pdf`.
+- Entry format: `- [Title (year)](publisher web page) · [PDF](pdf link) — *note*`. The PDF alone only when no publisher page links to it. In the sources registry (`docs/sources.csv`) the web page is `url` and the PDF is `pdf`.
 - `## Key Sources` holds 1 to 3 entries: the BC Guideline first, then a more recent or broader national guideline, then one high-yield "approach to" or "management of" review. Everything else goes under `## Further Resources`, straight after Key Sources.
 - Keep the BC Guidelines on the page, however old, at their current version.
+- When RxFiles has an appropriate resource for the condition, it goes in the Prescribing section (never Key Sources), with a note when it needs a subscription.
 - Remove summaries and reviews (PEER, journal reviews) older than the current version of the guideline they discuss, unless they cover something the guideline doesn't.
 - Sections in order: Key Sources · Further Resources · Algorithms and pathways · Assessment tools and calculators · Prescribing · Advice and referral · Patient resources · Review notes. No Evidence Pack placeholder heading and no comment embeds.
 - `system` matches the Conditions sub-folder.
 
+## Procedures pages
+
+- A Procedures page (`docs/5 Procedures`, `type: procedure`) holds how to do a hands-on procedure: step-by-step guides, videos and aftercare handouts, one section per group of procedures, a Canadian step-by-step source first. Flag steps, doses or indications written in our own words.
+- Which procedures NPs may do, privileging and courses belong on Scope, Training and Privileging; consent, infection control and local anesthesia on Before Any Procedure; when a procedure is indicated, and laceration repair, on the condition page.
+
 ## List sheets (Approaches, condition and other content pages)
 
-- Approaches, condition, Assessments, Prescribing, Practice, Populations, Resources and AI Tools pages keep their link lists in the CSV beside the page (same name, `.csv`), written in by the `<!-- nppr-list: ... -->` marker at build time. Items are added, changed or removed in the CSV, never in the page. Flag list items added to the page body.
-- Sheet columns: `heading, subheading, title, url, year, pdf, links, note, keywords, sub, region, only, source`, plus `kind` (blank, `box`, `note`, `md`) and `level` (blank, 0, 1, 2) on condition sheets. The year goes in `year`, not in `title`. Rows stay in the page's order. Flag a linked top-level row with no `region`, or a region code that isn't in `docs/regions.csv`.
+- Approaches, condition, Assessments, Procedures, Prescribing, Practice, Populations, Resources and AI Tools pages keep their link lists in the CSV beside the page (same name, `.csv`), written in by the `<!-- nppr-list: ... -->` marker at build time. Items are added, changed or removed in the CSV, never in the page. Flag list items added to the page body.
+- Sheet columns: `heading, subheading, title, url, year, pdf, links, note, keywords, sub, region, only, source`, plus `kind` (blank, `box`, `note`, `md`) and `level` (blank, 0, 1, 2) on condition sheets. The year goes in `year`, not in `title`. Rows stay in the page's order. Flag a linked top-level row with no `region`, or a region code that isn't in `docs/regions.csv`. A row for its region alone (RACE, eConsult, drug coverage, a regulator's standard, forms, contacts) is `only=yes`; on a condition page each BC Key Sources row has a one-line `only=other` copy at the top of Further Resources. In frontmatter, `"ON"` is quoted, since YAML reads a bare `ON` as true.
 - A new page is its frontmatter plus one sheet (Page standard, since 2026-11-05): its intro line is the sheet's first row (`kind=md`). Flag an intro line, heading or link written into the Markdown of a new page. Approaches pages keep their intro in the page and carry no More Approaches list (Joe, 2026-11-08); pages built before 2026-11-05 keep their intro line until the switch wave.
 - A document's facts live once in `docs/sources.csv` (the sources registry: id, title, publisher, url, pdf, year, version, region, kind, checked, supersedes, keywords). A sheet row names its document in `source` and leaves `url`, `pdf` and `year` blank (`-` keeps a cell blank on purpose). Flag a page that adds a frontmatter `sources` list, a row that repeats a registry document's url, PDF or year, a document added to two sheets instead of the registry, or a guideline update made on a page instead of in the registry row.
 - The Approaches section is a complete list of each source's "approach to" articles, whatever their age. When a newer guideline covers the same topic, the approach stays and the guideline is added beside it (in `links`) with its year.
@@ -44,6 +50,7 @@ Search is the site's key feature and NPPR's own (assets/search.json, built by np
 
 ## Structure
 
-- Adding, moving or removing a page updates the In This Section list on its section's `index.md` in the same PR.
+- Adding, moving or removing a page updates the In This Section list on its section's `index.md` in the same PR, and a new page has a `card-icon` (or `logo`) in its frontmatter for its card there. Flag a card grid written by hand on an index page: the build writes the cards.
+- A moved or renamed page has a redirect in nppr-website-config's `mkdocs.yml` (or `redirect_from` in its frontmatter).
 - Frontmatter follows `FRONTMATTER.md`: `status` is `draft`, `review` or `published`; `reviewers` is `[]` while draft; `review-due` is usually `last-reviewed` plus one year.
 - Changes go through a draft PR with a screenshot preview; Joe approves before a page is published or merged.

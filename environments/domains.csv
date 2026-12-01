@@ -1,6 +1,6 @@
 domain,environment,links,regions,unopened,hosts
 cmaj.ca,core 1 2,1014,CA:999 ?:13 md:2,yes,www.cmaj.ca
-gov.bc.ca,core 1 2,986,BC:561 ?:377 CA:41 ON:4 INTL:2 md:1,yes,engage.gov.bc.ca pharmacareformularysearch.gov.bc.ca pharmanetenrolment.gov.bc.ca www.bclaws.gov.bc.ca www.gov.bc.ca www2.gov.bc.ca
+gov.bc.ca,core 1 2,987,BC:562 ?:377 CA:41 ON:4 INTL:2 md:1,yes,engage.gov.bc.ca pharmacareformularysearch.gov.bc.ca pharmanetenrolment.gov.bc.ca www.bclaws.gov.bc.ca www.gov.bc.ca www2.gov.bc.ca
 pedscases.com,core 1 2,489,CA:486 md:3,yes,pedscases.com www.pedscases.com
 aafp.org,core 1 2,369,INTL:354 ?:14 md:1,,www.aafp.org
 ucalgary.ca,core 1 2,360,CA:355 md:5,yes,blackbook.ucalgary.ca calgaryguide.ucalgary.ca
@@ -9,7 +9,7 @@ ontariohealth.ca,core 1 2,264,ON:178 ?:84 md:2,yes,ontariohealth.ca www.ontarioh
 healthlinkbc.ca,core 1 2,219,BC:205 ?:14,,www.healthlinkbc.ca
 trekk.ca,core 1 2,214,CA:199 ?:13 md:2,yes,cms.trekk.ca trekk.ca
 dermnetnz.org,core 1 2,201,INTL:187 ?:14,,dermnetnz.org
-pathwaysbc.ca,core 1 2,149,BC:147 md:2,yes,pathwaysbc.ca
+pathwaysbc.ca,core 1 2,151,BC:149 md:2,yes,pathwaysbc.ca
 bccdc.ca,core 1 2,118,BC:84 ?:34,,www.bccdc.ca
 rxfiles.ca,core 1 2,117,CA:82 ?:35,yes,www.rxfiles.ca
 primarycarealberta.ca,core 1 2,105,AB:67 CA:26 ?:9 md:3,,www.primarycarealberta.ca

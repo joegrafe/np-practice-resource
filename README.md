@@ -22,9 +22,10 @@ Each tab matches a step of the visit:
 - Assessments — history, exam and tests
 - Conditions — diagnosis and management
 - Populations — who the patient is
+- Procedures — how to do hands-on procedures, and which ones NPs may do
 - Prescribing — treatment and coverage
 - Practice — scope, referral, and forms
-- Tools — loading current guidelines into AI tools
+- Tools — using AI tools safely, and loading current guidelines into them
 - Resources — background reading and supporting sources
 
 ## Core principles
@@ -36,12 +37,11 @@ Each tab matches a step of the visit:
 
 ## Current status
 
-The site currently includes condition pages and population pages, with a master plan outlining additional pages to build across every tab.
+Every tab has pages, with condition pages in all 13 body systems, and BC and Ontario readers each see their own province's sources first. A master plan sets out the pages still to build.
 
 Next priorities include:
-- NP scope and prescribing authority
-- drug coverage
-- lab and imaging guidance
+- more physical exam pages by body system, and point-of-care ultrasound (POCUS)
+- a calculators index
 - Evidence Packs for loading current guideline sets into AI tools like Heidi Evidence
 
 ## How you can help
