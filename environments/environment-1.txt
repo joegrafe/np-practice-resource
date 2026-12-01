@@ -50,6 +50,7 @@ bcruralhealth.org
 bcwomens.ca
 biomedcentral.com
 *.biomedcentral.com
+bleedingdisorderscanada.ca
 blood.ca
 *.blood.ca
 bmj.com
@@ -190,6 +191,7 @@ jrheum.org
 kdigo.org
 keltymentalhealth.ca
 kidsnewtocanada.ca
+letstalkperiod.ca
 libguides.com
 *.libguides.com
 liveplanbe.ca
@@ -235,7 +237,6 @@ nhconnections.ca
 nice.org.uk
 *.nice.org.uk
 nidus.ca
-nimh.nih.gov
 nlm.nih.gov
 *.nlm.nih.gov
 nnpbc.com
@@ -385,4 +386,5 @@ wiley.com
 *.wiley.com
 worksafebc.com
 wsib.ca
+yourperiod.ca
 youtube.com

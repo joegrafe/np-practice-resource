@@ -373,6 +373,7 @@ Each phase opens only when its gate is met (diagram in the doc, described here):
 - Later:
     - [x] Allergic rhinitis and anaphylaxis (Eyes, Ears, Nose and Throat; urgent care). Built 2026-11-09 (wave 22) as two pages: Allergic Rhinitis and Anaphylaxis.
     - [x] Post COVID-19 condition (Infectious Disease). Built 2026-11-09 (wave 22) as Post COVID-19 Condition (Long COVID).
+    - [x] Abnormal uterine bleeding (Sexual and Reproductive Health). Built 2026-12-01.
 
 ## Section page lists
 
