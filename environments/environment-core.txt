@@ -7,6 +7,7 @@ aap.org
 aboutkidshealth.ca
 accessalliance.ca
 acneandrosacea.ca
+acog.org
 ahajournals.org
 aidecanada.ca
 ajkd.org
@@ -61,6 +62,7 @@ bcruralhealth.org
 bcwomens.ca
 biomedcentral.com
 *.biomedcentral.com
+bleedingdisorderscanada.ca
 blood.ca
 *.blood.ca
 bmj.com
@@ -241,9 +243,6 @@ lakeheadu.ca
 *.lakeheadu.ca
 libguides.com
 *.libguides.com
-litfl.com
-liveplanbe.ca
-liver.ca
 lung.ca
 lunghealth.ca
 *.lunghealth.ca
@@ -396,5 +395,6 @@ wiley.com
 *.wiley.com
 worksafebc.com
 wsib.ca
+yourperiod.ca
 youtu.be
 youtube.com
