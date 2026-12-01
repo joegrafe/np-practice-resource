@@ -6,6 +6,7 @@ aap.org
 *.aap.org
 accessalliance.ca
 acneandrosacea.ca
+acog.org
 ahajournals.org
 ajkd.org
 albertahealthservices.ca
@@ -42,6 +43,7 @@ bcwomens.ca
 biomedcentral.com
 *.biomedcentral.com
 bjsm.bmj.com
+bleedingdisorderscanada.ca
 bmj.com
 *.bmj.com
 box.com
@@ -280,6 +282,7 @@ ox.ac.uk
 painbc.ca
 *.painbc.ca
 paincanada.ca
+parachute.ca
 pathwaysbc.ca
 patienteduc.ca
 *.patienteduc.ca
@@ -364,7 +367,6 @@ ucsd.edu
 *.ucsd.edu
 ucsf.edu
 *.ucsf.edu
-unlockfood.ca
 uptodate.com
 uspreventiveservicestaskforce.org
 utah.edu
@@ -393,5 +395,6 @@ wpath.org
 wsib.ca
 yorku.ca
 *.yorku.ca
+yourperiod.ca
 youtu.be
 youtube.com

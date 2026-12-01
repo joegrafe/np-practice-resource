@@ -85,6 +85,7 @@ status: published
     - [Anaphylaxis](Eyes%2C%20Ears%2C%20Nose%20and%20Throat/Anaphylaxis.md)
     - [Red Eye](Eyes%2C%20Ears%2C%20Nose%20and%20Throat/Red%20Eye.md)
 - [Sexual and Reproductive Health](Sexual%20and%20Reproductive%20Health/index.md)
+    - [Abnormal Uterine Bleeding](Sexual%20and%20Reproductive%20Health/Abnormal%20Uterine%20Bleeding.md)
     - [Contraception](Sexual%20and%20Reproductive%20Health/Contraception.md)
     - [Menopause](Sexual%20and%20Reproductive%20Health/Menopause.md)
     - [Sexually Transmitted Infections (STI)](Sexual%20and%20Reproductive%20Health/Sexually%20Transmitted%20Infections%20%28STI%29.md)

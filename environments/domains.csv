@@ -1,41 +1,41 @@
 domain,environment,links,regions,unopened,hosts
 cmaj.ca,core 1 2,1014,CA:999 ?:13 md:2,yes,www.cmaj.ca
-gov.bc.ca,core 1 2,986,BC:561 ?:377 CA:41 ON:4 INTL:2 md:1,yes,engage.gov.bc.ca pharmacareformularysearch.gov.bc.ca pharmanetenrolment.gov.bc.ca www.bclaws.gov.bc.ca www.gov.bc.ca www2.gov.bc.ca
-pedscases.com,core 1 2,489,CA:486 md:3,yes,pedscases.com www.pedscases.com
-aafp.org,core 1 2,369,INTL:354 ?:14 md:1,,www.aafp.org
-ucalgary.ca,core 1 2,360,CA:355 md:5,yes,blackbook.ucalgary.ca calgaryguide.ucalgary.ca
-cfp.ca,core 1 2,279,CA:269 ?:8 md:2,yes,www.cfp.ca
+gov.bc.ca,core 1 2,988,BC:563 ?:377 CA:41 ON:4 INTL:2 md:1,yes,engage.gov.bc.ca pharmacareformularysearch.gov.bc.ca pharmanetenrolment.gov.bc.ca www.bclaws.gov.bc.ca www.gov.bc.ca www2.gov.bc.ca
+pedscases.com,core 1 2,491,CA:488 md:3,yes,pedscases.com www.pedscases.com
+aafp.org,core 1 2,371,INTL:356 ?:14 md:1,yes,www.aafp.org
+ucalgary.ca,core 1 2,361,CA:356 md:5,yes,blackbook.ucalgary.ca calgaryguide.ucalgary.ca
+cfp.ca,core 1 2,280,CA:270 ?:8 md:2,yes,www.cfp.ca
 ontariohealth.ca,core 1 2,264,ON:178 ?:84 md:2,yes,ontariohealth.ca www.ontariohealth.ca
-healthlinkbc.ca,core 1 2,219,BC:205 ?:14,,www.healthlinkbc.ca
+healthlinkbc.ca,core 1 2,224,BC:210 ?:14,,www.healthlinkbc.ca
 trekk.ca,core 1 2,214,CA:199 ?:13 md:2,yes,cms.trekk.ca trekk.ca
 dermnetnz.org,core 1 2,201,INTL:187 ?:14,,dermnetnz.org
-pathwaysbc.ca,core 1 2,149,BC:147 md:2,yes,pathwaysbc.ca
+pathwaysbc.ca,core 1 2,152,BC:150 md:2,yes,pathwaysbc.ca
+rxfiles.ca,core 1 2,119,CA:84 ?:35,yes,www.rxfiles.ca
 bccdc.ca,core 1 2,118,BC:84 ?:34,,www.bccdc.ca
-rxfiles.ca,core 1 2,117,CA:82 ?:35,yes,www.rxfiles.ca
-primarycarealberta.ca,core 1 2,105,AB:67 CA:26 ?:9 md:3,,www.primarycarealberta.ca
+primarycarealberta.ca,core 1 2,109,AB:72 CA:25 ?:9 md:3,,www.primarycarealberta.ca
 bccnm.ca,core 1 2,98,BC:88 ?:9 md:1,,bccnm.ca public.bccnm.ca www.bccnm.ca
-cfpclearn.ca,core 1 2,89,CA:88 md:1,,cfpclearn.ca
+cfpclearn.ca,core 1 2,97,CA:88 ?:8 md:1,,cfpclearn.ca
 diabetes.ca,core 1 2,85,CA:49 ?:36,yes,diabetes.ca www.diabetes.ca
 mcgill.ca,core 1 2,79,CA:74 md:4 ?:1,,mjm.mcgill.ca
-albertahealthservices.ca,core 1 2,71,AB:50 ?:13 CA:8,,onecarepath.albertahealthservices.ca www.albertahealthservices.ca
+albertahealthservices.ca,core 1 2,71,AB:51 ?:13 CA:7,,onecarepath.albertahealthservices.ca www.albertahealthservices.ca
 bccsu.ca,core 1 2,66,BC:42 ?:24,,www.bccsu.ca
-mdcalc.com,core 1 2,62,INTL:62,yes,www.mdcalc.com
+mdcalc.com,core 1 2,63,INTL:63,yes,www.mdcalc.com
 canada.ca,core 1 2,56,CA:39 ?:17,,health-products.canada.ca recalls-rappels.canada.ca www.canada.ca
 cps.ca,core 1 2,54,CA:47 ?:7,,caringforkids.cps.ca cps.ca
 ubc.ca,core 1 2,54,BC:42 ?:10 CA:2,,caps-cpca.ubc.ca fom-familypractice-2025.sites.olt.ubc.ca guides.library.ubc.ca med-fom-fmprpostgrad.sites.olt.ubc.ca postgrad.familypractice.ubc.ca www.ti.ubc.ca
 transcarebc.ca,core 1 2,50,BC:40 ?:10,,www.transcarebc.ca
+thrombosiscanada.ca,core 1 2,48,CA:48,yes,thrombosiscanada.ca
 bugsanddrugs.org,core 1 2,47,?:45 CA:2,,www.bugsanddrugs.org
 cep.health,core 1 2,47,ON:28 CA:14 md:3 ?:2,yes,cep.health tools.cep.health
-thrombosiscanada.ca,core 1 2,47,CA:47,yes,thrombosiscanada.ca
+nice.org.uk,core 1 2,47,INTL:31 ?:16,yes,cks.nice.org.uk www.nice.org.uk
 bccancer.bc.ca,core 1 2,42,BC:21 ?:21,,www.bccancer.bc.ca
 canadiantaskforce.ca,core 1 2,42,CA:31 ?:10 md:1,,canadiantaskforce.ca frax.canadiantaskforce.ca
-nice.org.uk,core 1 2,41,INTL:29 ?:12,yes,cks.nice.org.uk www.nice.org.uk
+jogc.com,core 1 2,40,CA:34 ?:6,yes,www.jogc.com
 merckmanuals.com,core 1 2,39,INTL:39,,www.merckmanuals.com
 ontario.ca,core 1 2,38,ON:32 ?:6,yes,health811.ontario.ca www.ontario.ca
 stanford.edu,core 1 2,38,INTL:38,,stanfordmedicine25.stanford.edu
 choosingwiselycanada.org,core 1 2,35,CA:35,yes,choosingwiselycanada.org
 fnha.ca,core 1 2,35,BC:31 ?:4,,fnha.ca www.fnha.ca
-jogc.com,core 1 2,35,CA:29 ?:6,,www.jogc.com
 bcwomens.ca,core 1 2,34,BC:24 ?:10,,www.bcwomens.ca
 saskoer.ca,core 1 2,33,CA:32 SK:1,yes,www.saskoer.ca
 doi.org,core 1 2,32,CA:17 INTL:15,yes,doi.org
@@ -60,10 +60,10 @@ phsa.ca,core 1 2,15,BC:11 ?:4,yes,learninghub.phsa.ca libraries.phsa.ca www.phsa
 rheuminfo.com,core 1 2,15,CA:15,,rheuminfo.com
 ccsmh.ca,core 1 2,14,CA:14,,ccsmh.ca
 publichealthontario.ca,core 1 2,14,ON:7 ?:7,,www.publichealthontario.ca
+car.ca,core 1 2,13,?:12 CA:1,,car.ca
 menopause.org,core 1 2,13,INTL:7 ?:6,,menopause.org
 osteoporosis.ca,core 1 2,13,CA:10 ?:3,,osteoporosis.ca
 rccbc.ca,core 1 2,13,BC:9 ?:4,,rccbc.ca
-car.ca,core 1 2,12,?:11 CA:1,,car.ca
 islandhealth.ca,core 1 2,12,BC:10 ?:2,,medicalstaff.islandhealth.ca www.islandhealth.ca
 rheum.ca,core 1 2,12,CA:11 ?:1,,rheum.ca
 ucsd.edu,core 1 2,12,INTL:12,,sites.ucsd.edu
@@ -91,7 +91,7 @@ fraserhealth.ca,core 1 2,7,BC:6 ?:1,,www.fraserhealth.ca
 nurses.ab.ca,core 1 2,7,CA:5 AB:2,,cms.nurses.ab.ca nurses.ab.ca
 tally.so,core 1 2,7,md:7,,tally.so
 youtube.com,core 1 2,7,INTL:5 CA:2,,www.youtube.com youtube.com
-bcmj.org,core 1 2,6,BC:6,,bcmj.org
+bcmj.org,core 1 2,6,BC:6,yes,bcmj.org
 cfpc.ca,core 1 2,6,CA:5 ?:1,yes,selflearning.cfpc.ca www.cfpc.ca
 heretohelp.bc.ca,core 1 2,6,BC:6,,www.heretohelp.bc.ca
 ontariorenalnetwork.ca,core 1 2,6,ON:4 ?:2,,www.ontariorenalnetwork.ca
@@ -138,6 +138,7 @@ sexandu.ca,core 1 2,4,CA:4,,www.sexandu.ca
 tali.ai,core 1 2,4,CA:2 BC:2,,help.tali.ai tali.ai
 towardtheheart.com,core 1 2,4,BC:2 ?:2,,towardtheheart.com
 worksafebc.com,core 1 2,4,BC:3 ?:1,,www.worksafebc.com
+yourperiod.ca,core 1 2,4,CA:4,,www.yourperiod.ca
 ajkd.org,core 1 2,3,CA:2 ?:1,,www.ajkd.org
 cattonline.com,core 1 2,3,BC:3,,cattonline.com
 ccs.ca,core 1 2,3,CA:3,yes,ccs.ca
@@ -155,11 +156,11 @@ mchatscreen.com,core 1 2,3,INTL:3,,www.mchatscreen.com
 metaphi.ca,core 1 2,3,?:2 ON:1,,www.metaphi.ca
 nedic.ca,core 1 2,3,CA:3,,nedic.ca
 nimh.nih.gov,core 1 2,3,INTL:3,,www.nimh.nih.gov
-npao.org,core 2,3,ON:2 ?:1,yes,npao.org www.npao.org
-omdpracticehub.com,core 2,3,ON:3,,omdpracticehub.com
-ontariomidwives.ca,core 2,3,ON:3,,www.ontariomidwives.ca
+npao.org,core 1 2,3,ON:2 ?:1,yes,npao.org www.npao.org
+omdpracticehub.com,core 1 2,3,ON:3,,omdpracticehub.com
+ontariomidwives.ca,core 1 2,3,ON:3,,www.ontariomidwives.ca
 oup.com,core 1 2,3,CA:2 INTL:1,,academic.oup.com www.oup.com
-parachute.ca,core 1,3,CA:2 ?:1,,parachute.ca
+parachute.ca,core 1 2,3,CA:2 ?:1,,parachute.ca
 peerevidence.ca,core 1,3,CA:2 md:1,,peerevidence.ca
 pmmonline.org,core 2,3,INTL:3,,www.pmmonline.org
 practicalclinicalskills.com,core 2,3,INTL:3,,www.practicalclinicalskills.com
@@ -223,6 +224,7 @@ aamc.org,core 2,1,INTL:1,,students-residents.aamc.org
 aao.org,core 2,1,INTL:1,,www.aao.org
 aboutkidshealth.ca,core 1,1,CA:1,,www.aboutkidshealth.ca
 accessalliance.ca,core 2,1,ON:1,,accessalliance.ca
+acog.org,core 2,1,INTL:1,,www.acog.org
 ahajournals.org,core 2,1,INTL:1,,www.ahajournals.org
 aidecanada.ca,core 1,1,CA:1,,aidecanada.ca
 annallergy.org,core 2,1,INTL:1,yes,www.annallergy.org
@@ -297,9 +299,10 @@ ismp-canada.org,core 1,1,CA:1,,www.ismp-canada.org
 issbc.org,core 1,1,BC:1,,issbc.org
 keltyeatingdisorders.ca,core 2,1,BC:1,yes,cfe.keltyeatingdisorders.ca keltyeatingdisorders.ca
 lakeheadu.ca,core 2,1,ON:1,,libguides.lakeheadu.ca
-litfl.com,core 2,1,INTL:1,,litfl.com
-liveplanbe.ca,core 1,1,CA:1,,liveplanbe.ca
-liver.ca,core 1,1,CA:1,,liver.ca
+letstalkperiod.ca,1,1,CA:1,,letstalkperiod.ca
+litfl.com,2,1,INTL:1,,litfl.com
+liveplanbe.ca,1,1,CA:1,,liveplanbe.ca
+liver.ca,1,1,CA:1,,liver.ca
 longcovidweb.ca,1,1,CA:1,,www.longcovidweb.ca
 lookingglassbc.com,1,1,BC:1,,lookingglassbc.com
 lookseechecklist.com,1,1,CA:1,,lookseechecklist.com
@@ -376,6 +379,7 @@ aap.org,core 1 2,0,,yes,publications.aap.org
 acneandrosacea.ca,core 1 2,0,,yes,www.acneandrosacea.ca
 allergyasthma.ca,core 1 2,0,,yes,allergyasthma.ca
 badgut.org,2,0,,yes,badgut.org
+bleedingdisorderscanada.ca,core 1 2,0,,yes,www.bleedingdisorderscanada.ca
 cambridge.org,core 1 2,0,previous:1,,www.cambridge.org
 canadianliverfoundation.ca,2,0,,yes,www.canadianliverfoundation.ca
 cancercareontario.ca,2,0,,yes,www.cancercareontario.ca
@@ -453,4 +457,4 @@ frax.shef.ac.uk,2,0,previous:1,,
 rch.org.au,2,0,previous:1,,
 shop.healthcarebc.ca,2,0,previous:1,,
 stanford25.org,2,0,previous:1,,
-unlockfood.ca,2,0,previous:1,,
+unlockfood.ca,-,0,previous:1,,

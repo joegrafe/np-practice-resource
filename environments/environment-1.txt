@@ -50,6 +50,7 @@ bcruralhealth.org
 bcwomens.ca
 biomedcentral.com
 *.biomedcentral.com
+bleedingdisorderscanada.ca
 blood.ca
 *.blood.ca
 bmj.com
@@ -190,6 +191,7 @@ jrheum.org
 kdigo.org
 keltymentalhealth.ca
 kidsnewtocanada.ca
+letstalkperiod.ca
 libguides.com
 *.libguides.com
 liveplanbe.ca
@@ -243,6 +245,7 @@ nnpbc.com
 northernhealth.ca
 *.northernhealth.ca
 npac-aiipc.org
+npao.org
 npcircle.ca
 npjournal.org
 nurses.ab.ca
@@ -252,10 +255,12 @@ ohri.ca
 *.ohri.ca
 oipc.bc.ca
 oma.org
+omdpracticehub.com
 onlinecjc.ca
 ontario.ca
 *.ontario.ca
 ontariohealth.ca
+ontariomidwives.ca
 ontariorenalnetwork.ca
 ophthalmology.ca
 optometrists.ca
@@ -385,4 +390,5 @@ wiley.com
 *.wiley.com
 worksafebc.com
 wsib.ca
+yourperiod.ca
 youtube.com
