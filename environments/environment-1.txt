@@ -245,7 +245,6 @@ nnpbc.com
 northernhealth.ca
 *.northernhealth.ca
 npac-aiipc.org
-npao.org
 npcircle.ca
 npjournal.org
 nurses.ab.ca
@@ -255,12 +254,10 @@ ohri.ca
 *.ohri.ca
 oipc.bc.ca
 oma.org
-omdpracticehub.com
 onlinecjc.ca
 ontario.ca
 *.ontario.ca
 ontariohealth.ca
-ontariomidwives.ca
 ontariorenalnetwork.ca
 ophthalmology.ca
 optometrists.ca
