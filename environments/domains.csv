@@ -155,7 +155,7 @@ lung.ca,core 1 2,3,CA:3,,www.lung.ca
 mchatscreen.com,core 1 2,3,INTL:3,,www.mchatscreen.com
 metaphi.ca,core 1 2,3,?:2 ON:1,,www.metaphi.ca
 nedic.ca,core 1 2,3,CA:3,,nedic.ca
-nimh.nih.gov,core 1 2,3,INTL:3,,www.nimh.nih.gov
+nimh.nih.gov,core 2,3,INTL:3,,www.nimh.nih.gov
 npao.org,core 2,3,ON:2 ?:1,yes,npao.org www.npao.org
 omdpracticehub.com,core 2,3,ON:3,,omdpracticehub.com
 ontariomidwives.ca,core 2,3,ON:3,,www.ontariomidwives.ca
