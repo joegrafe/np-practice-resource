@@ -37,10 +37,10 @@ aliases:
   - pictorial blood assessment chart
   - PBAC
   - Self-BAT
-status: draft
+status: published
 last-reviewed: 2026-12-01
 review-due: 2027-12-01
-reviewers: []
+reviewers: [joegrafe]
 ---
 <!-- Built 2026-12-01. Sources checked that day.
      No BC source for abnormal uterine bleeding itself: no BC Guideline (GPAC list), no BC Provincial Academic Detailing topic, no Pathways BC Enhanced Care Pathway (only Post-Menopausal Bleeding), nothing from the Therapeutics Initiative.
