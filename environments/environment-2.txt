@@ -43,6 +43,7 @@ bcwomens.ca
 biomedcentral.com
 *.biomedcentral.com
 bjsm.bmj.com
+blackandbrownskin.co.uk
 bmj.com
 *.bmj.com
 box.com
@@ -248,7 +249,6 @@ nosm.ca
 npao.org
 npjournal.org
 nurses.ab.ca
-*.nurses.ab.ca
 obesitycanada.ca
 objectivehealth.ca
 ocpinfo.com

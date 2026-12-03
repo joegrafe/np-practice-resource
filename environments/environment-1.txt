@@ -133,6 +133,7 @@ doi.org
 dontforgetthebubbles.com
 dpic.org
 dropthelabel.ca
+drugsearch.ca
 easyauscultation.com
 ecgmadesimple.ca
 echoontario.ca
@@ -247,7 +248,6 @@ npac-aiipc.org
 npcircle.ca
 npjournal.org
 nurses.ab.ca
-*.nurses.ab.ca
 obesitycanada.ca
 ohri.ca
 *.ohri.ca
@@ -331,6 +331,7 @@ stopbang.ca
 strokebestpractices.ca
 surreyplace.ca
 *.surreyplace.ca
+switchrx.com
 sydney.edu.au
 *.sydney.edu.au
 tali.ai
