@@ -62,6 +62,7 @@ bcruralhealth.org
 bcwomens.ca
 biomedcentral.com
 *.biomedcentral.com
+blackandbrownskin.co.uk
 bleedingdisorderscanada.ca
 blood.ca
 *.blood.ca
@@ -155,6 +156,7 @@ doi.org
 dontforgetthebubbles.com
 dpic.org
 dropthelabel.ca
+drugsearch.ca
 dynamed.com
 easyauscultation.com
 ecgmadesimple.ca
@@ -239,8 +241,7 @@ keltyeatingdisorders.ca
 *.keltyeatingdisorders.ca
 keltymentalhealth.ca
 kidsnewtocanada.ca
-lakeheadu.ca
-*.lakeheadu.ca
+letstalkperiod.ca
 libguides.com
 *.libguides.com
 lung.ca
@@ -278,7 +279,6 @@ northernhealth.ca
 npao.org
 npjournal.org
 nurses.ab.ca
-*.nurses.ab.ca
 obesitycanada.ca
 ohri.ca
 *.ohri.ca
