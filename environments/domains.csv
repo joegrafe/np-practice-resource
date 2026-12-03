@@ -4,7 +4,7 @@ gov.bc.ca,core 1 2,988,BC:563 ?:377 CA:41 ON:4 INTL:2 md:1,yes,engage.gov.bc.ca 
 pedscases.com,core 1 2,491,CA:488 md:3,yes,pedscases.com www.pedscases.com
 aafp.org,core 1 2,371,INTL:356 ?:14 md:1,yes,www.aafp.org
 ucalgary.ca,core 1 2,361,CA:356 md:5,yes,blackbook.ucalgary.ca calgaryguide.ucalgary.ca
-cfp.ca,core 1 2,280,CA:270 ?:8 md:2,yes,www.cfp.ca
+cfp.ca,core 1 2,281,CA:271 ?:8 md:2,yes,www.cfp.ca
 ontariohealth.ca,core 1 2,264,ON:178 ?:84 md:2,yes,ontariohealth.ca www.ontariohealth.ca
 healthlinkbc.ca,core 1 2,224,BC:210 ?:14,,www.healthlinkbc.ca
 trekk.ca,core 1 2,214,CA:199 ?:13 md:2,yes,cms.trekk.ca trekk.ca
@@ -91,6 +91,7 @@ biomedcentral.com,core 1 2,7,CA:7,yes,aacijournal.biomedcentral.com bmcpsychiatr
 fraserhealth.ca,core 1 2,7,BC:6 ?:1,,www.fraserhealth.ca
 nurses.ab.ca,core 1 2,7,CA:5 AB:2,,nurses.ab.ca
 tally.so,core 1 2,7,md:7,,tally.so
+yourperiod.ca,core 1 2,7,CA:7,,www.yourperiod.ca
 youtube.com,core 1 2,7,INTL:5 CA:2,,www.youtube.com youtube.com
 bcmj.org,core 1 2,6,BC:6,,bcmj.org
 cfpc.ca,core 1 2,6,CA:5 ?:1,yes,selflearning.cfpc.ca www.cfpc.ca
@@ -138,7 +139,6 @@ sexandu.ca,core 1 2,4,CA:4,,www.sexandu.ca
 tali.ai,core 1 2,4,CA:2 BC:2,,help.tali.ai tali.ai
 towardtheheart.com,core 1 2,4,BC:2 ?:2,,towardtheheart.com
 worksafebc.com,core 1 2,4,BC:3 ?:1,,www.worksafebc.com
-yourperiod.ca,core 1 2,4,CA:4,,www.yourperiod.ca
 ajkd.org,core 1 2,3,CA:2 ?:1,,www.ajkd.org
 cattonline.com,core 1 2,3,BC:3,,cattonline.com
 ccs.ca,core 1 2,3,CA:3,yes,ccs.ca

@@ -182,7 +182,7 @@ AUDIT_RULES = {"region-order", "intro-in-page", "section-order", "key-sources", 
                "duplicate", "pdf-alone", "year", "rxfiles", "aafp-first", "jurisdiction",
                "bc-wording", "md-links", "search", "index-list", "index-blocks", "registry-checked", "imaging-section",
                "pathways-referral"}
-WARN_ONLY = {"review-due", "registry-checked"}
+WARN_ONLY = {"review-due", "registry-checked", "search-kind"}
 # Page standard: section order on a condition page (Review notes and the Evidence Pack
 # link are added by later steps); the sections other sheet-backed pages open and close with.
 CONDITION_ORDER = ["key sources", "further resources", "algorithms and pathways",
@@ -989,6 +989,33 @@ def check_reviewers(docs, team, f):
                   level="warning")
 
 
+# Page types whose own section headings each need a search type in CONDITION_KINDS
+# (scripts/search_data.py in nppr-website-config): Page standard, Population and Resources pages.
+SEARCH_KIND_TYPES = {"population", "resource"}
+
+
+def load_condition_kinds(config):
+    """The section headings scripts/search_data.py gives a search type, or None without the config."""
+    script = config / "scripts" / "search_data.py" if config else None
+    if not script or not script.exists():
+        return None
+    m = re.search(r"^CONDITION_KINDS = \{(.*?)^\}", script.read_text(encoding="utf-8"), re.S | re.M)
+    return set(re.findall(r'"([^"]+)":', m.group(1))) if m else None
+
+
+def audit_search_kinds(path, rel, f, meta, kinds):
+    """search-kind: a heading on a Population or Resources sheet has its search type in CONDITION_KINDS."""
+    if kinds is None or meta.get("type") not in SEARCH_KIND_TYPES:
+        return
+    seen = set()
+    for n, row in read_sheet(path)[1]:
+        heading = row.get("heading", "")
+        if heading and heading not in seen:
+            seen.add(heading)
+            if heading not in kinds:
+                f.add("search-kind", rel, n, f'Section "{heading}" has no search type: add it to CONDITION_KINDS in nppr-website-config scripts/search_data.py.')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("docs", nargs="?", default="docs")
@@ -1006,6 +1033,7 @@ def main():
     superseded = audit_registry(registry, registry_sheet.as_posix(), f) if registry else {}
     config = pathlib.Path(args.config or os.environ.get("NPPR_CONFIG_DIR") or docs.resolve().parent.parent / SITE_SUBDIR)
     search_checks, alias_pages = load_search_files(config if config.is_dir() else None)
+    condition_kinds = load_condition_kinds(config if config.is_dir() else None)
     if search_checks is None:
         print(f"note: search rule skipped, nppr-website-config not found at {config} (--config or NPPR_CONFIG_DIR)")
     pages, sheet_page, sheet_meta = {}, {}, {}  # page rel -> meta; sheet rel -> page rel; sheet path -> meta
@@ -1050,6 +1078,7 @@ def main():
             check_sheet(path, rel, f, registry, by_address, condition=path.resolve() in condition_sheets)
             if path.resolve() in sheet_meta:
                 audit_sheet(path, rel, f, sheet_meta[path.resolve()], registry, by_address, superseded)
+                audit_search_kinds(path, rel, f, sheet_meta[path.resolve()], condition_kinds)
         if path.resolve() not in used:
             f.add("list-sheet", rel, 1, "No page has an nppr-list marker for this sheet.")
 
