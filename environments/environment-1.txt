@@ -1,8 +1,10 @@
 aafp.org
 aap.org
 *.aap.org
+abortioncarecanada.ca
 aboutkidshealth.ca
 acneandrosacea.ca
+actioncanadashr.org
 aidecanada.ca
 ajkd.org
 albertadoctors.org
@@ -173,6 +175,8 @@ heretohelp.bc.ca
 hopeair.ca
 hopeforwellness.ca
 hqontario.ca
+hres.ca
+*.hres.ca
 hypertension.ca
 icbc.com
 *.icbc.com
@@ -242,6 +246,7 @@ nlm.nih.gov
 *.nlm.nih.gov
 nnpbc.com
 *.nnpbc.com
+nordicpharmapro.ca
 northernhealth.ca
 *.northernhealth.ca
 npac-aiipc.org
