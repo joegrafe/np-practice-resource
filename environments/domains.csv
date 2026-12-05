@@ -20,7 +20,7 @@ mcgill.ca,core 1 2,79,CA:74 md:4 ?:1,,mjm.mcgill.ca
 albertahealthservices.ca,core 1 2,71,AB:51 ?:13 CA:7,,onecarepath.albertahealthservices.ca www.albertahealthservices.ca
 bccsu.ca,core 1 2,66,BC:42 ?:24,,www.bccsu.ca
 mdcalc.com,core 1 2,63,INTL:63,yes,www.mdcalc.com
-canada.ca,core 1 2,56,CA:39 ?:17,,health-products.canada.ca recalls-rappels.canada.ca www.canada.ca
+canada.ca,core 1 2,57,CA:40 ?:17,,health-products.canada.ca recalls-rappels.canada.ca www.canada.ca
 cps.ca,core 1 2,54,CA:47 ?:7,,caringforkids.cps.ca cps.ca
 ubc.ca,core 1 2,54,BC:42 ?:10 CA:2,,caps-cpca.ubc.ca fom-familypractice-2025.sites.olt.ubc.ca guides.library.ubc.ca med-fom-fmprpostgrad.sites.olt.ubc.ca postgrad.familypractice.ubc.ca www.ti.ubc.ca
 transcarebc.ca,core 1 2,50,BC:40 ?:10,,www.transcarebc.ca
@@ -85,21 +85,21 @@ eyeguru.org,core 1 2,8,INTL:8,,eyeguru.org
 geekymedics.com,core 1 2,8,INTL:8,yes,geekymedics.com
 interiorhealth.ca,core 1 2,8,BC:8,yes,www.interiorhealth.ca
 nnpbc.com,core 1 2,8,BC:8,yes,portal.nnpbc.com www.nnpbc.com
+sogc.org,core 1 2,8,CA:8,,caps.sogc.org sogc.org www.sogc.org
 who.int,core 1 2,8,INTL:8,,apps.who.int iris.who.int www.who.int
 wiley.com,core 1 2,8,INTL:3 ?:3 CA:2,,agsjournals.onlinelibrary.wiley.com alz-journals.onlinelibrary.wiley.com obgyn.onlinelibrary.wiley.com www.wiley.com
 biomedcentral.com,core 1 2,7,CA:7,yes,aacijournal.biomedcentral.com bmcpsychiatry.biomedcentral.com jeatdisord.biomedcentral.com
+cfpc.ca,core 1 2,7,CA:6 ?:1,yes,selflearning.cfpc.ca www.cfpc.ca
 fraserhealth.ca,core 1 2,7,BC:6 ?:1,,www.fraserhealth.ca
 nurses.ab.ca,core 1 2,7,CA:5 AB:2,,nurses.ab.ca
 tally.so,core 1 2,7,md:7,,tally.so
 yourperiod.ca,core 1 2,7,CA:7,,www.yourperiod.ca
 youtube.com,core 1 2,7,INTL:5 CA:2,,www.youtube.com youtube.com
 bcmj.org,core 1 2,6,BC:6,,bcmj.org
-cfpc.ca,core 1 2,6,CA:5 ?:1,yes,selflearning.cfpc.ca www.cfpc.ca
 heretohelp.bc.ca,core 1 2,6,BC:6,,www.heretohelp.bc.ca
 ontariorenalnetwork.ca,core 1 2,6,ON:4 ?:2,,www.ontariorenalnetwork.ca
 painbc.ca,core 1 2,6,BC:6,,learn.painbc.ca painbc.ca resources.painbc.ca
 sagepub.com,core 1 2,6,CA:4 ?:2,,journals.sagepub.com
-sogc.org,core 1 2,6,CA:6,,caps.sogc.org sogc.org
 strokebestpractices.ca,core 1 2,6,CA:5 ?:1,,www.strokebestpractices.ca
 utah.edu,core 1 2,6,INTL:6,,morancore.utah.edu neurologicexam.med.utah.edu
 va.gov,core 1 2,6,INTL:3 ?:3,,www.healthquality.va.gov www.ptsd.va.gov
@@ -167,6 +167,7 @@ practicalclinicalskills.com,core 2,3,INTL:3,,www.practicalclinicalskills.com
 recmap.org,core 1,3,CA:3,,can-pcc.recmap.org
 scribeberry.com,core 1,3,BC:2 CA:1,,help.scribeberry.com www.scribeberry.com
 ubcplastics.ca,core 1,3,BC:3,,www.ubcplastics.ca
+abortioncarecanada.ca,core 1,2,CA:2,,abortioncarecanada.ca
 albertadoctors.org,core 1,2,AB:2,,www.albertadoctors.org
 antibioticwise.ca,core 1,2,BC:1 ?:1,,antibioticwise.ca
 asia-spinalinjury.org,core 2,2,INTL:2,,asia-spinalinjury.org
@@ -225,6 +226,7 @@ aao.org,core 2,1,INTL:1,,www.aao.org
 aboutkidshealth.ca,core 1,1,CA:1,,www.aboutkidshealth.ca
 accessalliance.ca,core 2,1,ON:1,,accessalliance.ca
 acog.org,core 2,1,INTL:1,,www.acog.org
+actioncanadashr.org,core 1,1,CA:1,,www.actioncanadashr.org
 ahajournals.org,core 2,1,INTL:1,,www.ahajournals.org
 aidecanada.ca,core 1,1,CA:1,,aidecanada.ca
 annallergy.org,core 2,1,INTL:1,yes,www.annallergy.org
@@ -289,6 +291,7 @@ healthproductshortages.ca,core 1,1,?:1,,healthproductshortages.ca
 hopeair.ca,core 1,1,CA:1,,hopeair.ca
 hopeforwellness.ca,core 1,1,CA:1,,www.hopeforwellness.ca
 hqontario.ca,core 1,1,CA:1,,hqontario.ca
+hres.ca,core 1,1,CA:1,,pdf.hres.ca
 iconproject.org,core 1,1,BC:1,,iconproject.org
 idsociety.org,core 2,1,INTL:1,,www.idsociety.org
 ihi.org,core 2,1,INTL:1,,www.ihi.org
@@ -298,11 +301,11 @@ indigenoushealthnh.ca,core 1,1,BC:1,,www.indigenoushealthnh.ca
 intercom.help,core 2,1,INTL:1,,intercom.help
 intrepidlab.ca,core 2,1,CA:1,yes,intrepidlab.ca
 ipc.on.ca,core 2,1,ON:1,yes,www.ipc.on.ca
-ismp-canada.org,core 1,1,CA:1,,www.ismp-canada.org
-issbc.org,core 1,1,BC:1,,issbc.org
-keltyeatingdisorders.ca,core 2,1,BC:1,yes,cfe.keltyeatingdisorders.ca keltyeatingdisorders.ca
+ismp-canada.org,1,1,CA:1,,www.ismp-canada.org
+issbc.org,1,1,BC:1,,issbc.org
+keltyeatingdisorders.ca,2,1,BC:1,yes,cfe.keltyeatingdisorders.ca keltyeatingdisorders.ca
 lakeheadu.ca,2,1,ON:1,,libguides.lakeheadu.ca
-letstalkperiod.ca,core 1,1,CA:1,,letstalkperiod.ca
+letstalkperiod.ca,1,1,CA:1,,letstalkperiod.ca
 litfl.com,2,1,INTL:1,,litfl.com
 liveplanbe.ca,1,1,CA:1,,liveplanbe.ca
 liver.ca,1,1,CA:1,,liver.ca
@@ -402,6 +405,7 @@ mothertobaby.org,2,0,,yes,mothertobaby.org
 ncbi.nlm.nih.gov,core 1 2,0,previous:1,,www.ncbi.nlm.nih.gov
 nicotinedependenceclinic.com,2,0,,yes,www.nicotinedependenceclinic.com
 nipissingu.ca,2,0,,yes,libguides.nipissingu.ca
+nordicpharmapro.ca,core 1 2,0,,yes,www.nordicpharmapro.ca
 npjournal.org,core 1 2,0,,yes,www.npjournal.org
 ocpinfo.com,2,0,,yes,www.ocpinfo.com
 ontariopalliativecarenetwork.ca,2,0,,yes,www.ontariopalliativecarenetwork.ca
