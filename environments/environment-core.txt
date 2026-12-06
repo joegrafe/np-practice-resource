@@ -4,10 +4,12 @@ aamc.org
 aao.org
 aap.org
 *.aap.org
+abortioncarecanada.ca
 aboutkidshealth.ca
 accessalliance.ca
 acneandrosacea.ca
 acog.org
+actioncanadashr.org
 ahajournals.org
 aidecanada.ca
 ajkd.org
@@ -210,6 +212,8 @@ hign.org
 hopeair.ca
 hopeforwellness.ca
 hqontario.ca
+hres.ca
+*.hres.ca
 hypertension.ca
 icbc.com
 *.icbc.com
@@ -223,12 +227,9 @@ infoway-inforoute.ca
 intercom.help
 interiorhealth.ca
 intrepidlab.ca
-ipc.on.ca
 iphcc.ca
 islandhealth.ca
 *.islandhealth.ca
-ismp-canada.org
-issbc.org
 jaad.org
 jaadinternational.org
 jabfm.org
@@ -237,11 +238,8 @@ jogc.com
 jrheum.org
 kdigo.org
 keele.health
-keltyeatingdisorders.ca
-*.keltyeatingdisorders.ca
 keltymentalhealth.ca
 kidsnewtocanada.ca
-letstalkperiod.ca
 libguides.com
 *.libguides.com
 lung.ca
@@ -274,6 +272,7 @@ nlm.nih.gov
 *.nlm.nih.gov
 nnpbc.com
 *.nnpbc.com
+nordicpharmapro.ca
 northernhealth.ca
 *.northernhealth.ca
 npao.org
@@ -292,6 +291,7 @@ ontariomidwives.ca
 ontariorenalnetwork.ca
 ontariorheum.ca
 ophthalmology.ca
+optionsforsexualhealth.org
 optometrists.ca
 osteopathic.org
 *.osteopathic.org

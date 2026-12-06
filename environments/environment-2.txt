@@ -243,6 +243,7 @@ nlm.nih.gov
 *.nlm.nih.gov
 nnpbc.com
 *.nnpbc.com
+nordicpharmapro.ca
 northernhealth.ca
 *.northernhealth.ca
 nosm.ca
