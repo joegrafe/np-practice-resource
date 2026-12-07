@@ -7,6 +7,7 @@ status: draft
 last-reviewed: <% tp.date.now("YYYY-MM-DD") %>
 review-due: <% tp.date.now("YYYY-MM-DD", 365) %>
 reviewers: []
+card-icon: ""              # Material Design icon name for this page's card on the Practice index, e.g. briefcase-outline (FRONTMATTER.md)
 ---
 <!-- Which practice topic this page covers for NPs and what lives on other Practice pages.
      Link each standard or rule to its source (the regulator, ministry or program).

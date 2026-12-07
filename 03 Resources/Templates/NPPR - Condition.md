@@ -21,6 +21,7 @@ reviewers: []
      Further Resources: every other source, BC first, then national, then international (label it). One box or line per guideline, its PDF, algorithm and chapters on level 1 rows under it.
      Algorithms and Pathways: BC first, then Alberta's Pathway Hub.
      Assessment Tools and Calculators: a BC or Canadian calculator first (BC Guidelines appendices, Thrombosis Canada clinical tools), then MDCalc and other sites as required. Not MDCalc's Framingham (hard coronary model): use BC Guidelines CVD Appendix B.
+     Imaging guidance (BC Appropriate Imaging sections, CT and MRI appropriateness criteria, CAR referral guidelines) goes in this section too, even when it is the page's only BC guideline: never in Key Sources, and with no only=other copy under Further Resources. Choosing Wisely patient leaflets on imaging stay in Patient Resources. check_pages.py checks it (imaging-section).
      Prescribing: always the RxFiles page when RxFiles has an appropriate resource (note when it needs a subscription). Special Authority criteria and forms go last, in one box.
      Advice and Referral: RACE, then the Pathways BC row (source pathways-bc, only=yes), its url the condition's Pathways specialty page (https://pathwaysbc.ca/specialties/<id>, a second specialty in links), then other regions' lines. check_pages.py fails a condition sheet without the Pathways row.
      Every linked top-level row carries a region code from docs/regions.csv (BC, AB, ON, CA, US, INTL): the jurisdiction the content is written for, not the publisher's address.

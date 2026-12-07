@@ -7,6 +7,7 @@ status: draft
 last-reviewed: <% tp.date.now("YYYY-MM-DD") %>
 review-due: <% tp.date.now("YYYY-MM-DD", 365) %>
 reviewers: []
+card-icon: ""              # Material Design icon name for this page's card on the Assessments index, e.g. stethoscope (FRONTMATTER.md); leave out on a page listed under another page's card
 ---
 <!-- Which exam, test or tool family this page indexes across conditions, and what lives elsewhere (condition pages keep their own tools; drug calculators are on Prescribing).
      Sources unconfirmed because their sites block checks, and what was left out and why.

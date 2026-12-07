@@ -142,7 +142,6 @@ worksafebc.com,core 1 2,4,BC:3 ?:1,,www.worksafebc.com
 ajkd.org,core 1 2,3,CA:2 ?:1,,www.ajkd.org
 cattonline.com,core 1 2,3,BC:3,,cattonline.com
 ccs.ca,core 1 2,3,CA:3,yes,ccs.ca
-compassbc.ca,core 1 2,3,BC:3,,compassbc.ca www.compassbc.ca
 crafft.org,core 1 2,3,INTL:3,,crafft.org
 dal.ca,core 1 2,3,CA:3,,cdn.dal.ca www.dal.ca
 dermatology.ca,core 1 2,3,CA:3,,dermatology.ca
@@ -155,7 +154,7 @@ lung.ca,core 1 2,3,CA:3,,www.lung.ca
 mchatscreen.com,core 1 2,3,INTL:3,,www.mchatscreen.com
 metaphi.ca,core 1 2,3,?:2 ON:1,,www.metaphi.ca
 nedic.ca,core 1 2,3,CA:3,,nedic.ca
-nimh.nih.gov,core 2,3,INTL:3,,www.nimh.nih.gov
+nimh.nih.gov,core 1 2,3,INTL:3,,www.nimh.nih.gov
 npao.org,core 2,3,ON:2 ?:1,yes,npao.org www.npao.org
 omdpracticehub.com,core 2,3,ON:3,,omdpracticehub.com
 ontariomidwives.ca,core 2,3,ON:3,,www.ontariomidwives.ca
@@ -185,6 +184,7 @@ cdhf.ca,core 1,2,CA:2,,cdhf.ca
 cirrhosiscare.ca,core 1,2,AB:2,,cirrhosiscare.ca
 ckdpathway.ca,core 1,2,AB:2,,ckdpathway.ca
 cmpa-acpm.ca,core 1,2,CA:2,,www.cmpa-acpm.ca
+compassbc.ca,core 1,2,BC:2,,compassbc.ca
 cpsbc.ca,core 1,2,BC:2,,www.cpsbc.ca
 creativecommons.org,core 1,2,md:2,,creativecommons.org
 crism.ca,core 1,2,CA:1 ?:1,,crism.ca
