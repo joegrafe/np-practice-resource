@@ -7,6 +7,7 @@ status: draft
 last-reviewed: <% tp.date.now("YYYY-MM-DD") %>
 review-due: <% tp.date.now("YYYY-MM-DD", 365) %>
 reviewers: []
+card-icon: ""              # Material Design icon name for this page's card on the Prescribing index, e.g. pill (FRONTMATTER.md)
 description: ""
 ---
 <!-- Link to each reference; don't give dosing or recommendations in our own words.

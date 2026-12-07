@@ -74,8 +74,10 @@ Checks:
   index-blocks   a section index page that leaves the shared blocks (Joe, 2026-11-17): a
                  hand-written card grid (the build writes the cards from the In This
                  Section list), no intro line or description, a section search box with
-                 no data-section, Also See before In This Section or not last, or an
-                 In This Section line the build can't turn into a card
+                 no data-section, Also See before In This Section or not last, an
+                 In This Section line the build can't turn into a card, or a page with
+                 a card of its own (a top-level line) and no card-icon or logo, unless
+                 the index has a card-icon for its pages to take (drift check, 2026-12-06)
   registry-checked  a registry row with no checked date, or one older than 12 months
                  (a warning: a few sites block the build network, see UNOPENED-SOURCES.csv)
   pathways-referral  a condition page with no Pathways BC directory row (registry id
@@ -103,6 +105,7 @@ import os
 import pathlib
 import re
 import sys
+import urllib.parse
 
 import yaml
 
@@ -768,6 +771,7 @@ def audit_indexes(docs, f):
 
 
 INDEX_ITEM = re.compile(r"^(?:- |\s{2,}- )\[[^\]]+\]\([^)\s]+\)(?:\s+—\s+\*.+\*)?\s*$")
+CARD_ICON = re.compile(r"^(?:card-icon|logo):\s*[\"']?[^\s\"'#]", re.M)  # a card-icon or logo with a value
 
 
 def audit_index_blocks(docs, f):
@@ -802,6 +806,15 @@ def audit_index_blocks(docs, f):
                 inside = line[3:].strip() == "In This Section"
             elif inside and line.strip() and not line.lstrip().startswith("*") and not INDEX_ITEM.match(line):
                 f.add("index-blocks", rel, 1, f"In This Section line the build can't turn into a card (use \"- [Title](Page.md) — *note*\", sub-pages indented): {line.strip()[:60]}")
+            elif inside and line.startswith("- ") and not CARD_ICON.search(front):
+                # A top-level line is a card of its own: its page carries the icon, unless this
+                # index has one for its pages to take (a body-system index under Conditions).
+                target = MD_URL.search(line).group(1)
+                page = pathlib.Path(os.path.normpath(index.parent / urllib.parse.unquote(target)))
+                if target.endswith(".md") and not URL.match(target) and page.exists():
+                    pm = FRONT.match(page.read_text(encoding="utf-8"))
+                    if not (pm and CARD_ICON.search(pm.group(1))):
+                        f.add("index-blocks", page.as_posix(), 1, f"No card-icon (or logo) for this page's card on {rel}: add a Material Design icon name to its frontmatter (FRONTMATTER.md).")
 
 
 def audit_registry(registry, rel, f):
@@ -863,9 +876,16 @@ def write_scorecard(out_dir, items, pages, sheet_page):
     return out_dir / "scorecard.csv"
 
 
+def _plain_address(address):
+    """An address without its scheme, www. or closing slash, host in lower case:
+    https://www.compassbc.ca/ and https://compassbc.ca are one document (drift check, 2026-12-06)."""
+    m = re.match(r"^https?://(?:www\.)?([^/?#]*)(.*)$", address.strip(), re.I)
+    return (m.group(1).lower() + m.group(2)).rstrip("/") if m else address.rstrip("/")
+
+
 def check_registry(path, rel, f):
     """docs/sources.csv: one row per document. Returns ({id: row}, {address: id})."""
-    registry, by_address = {}, {}
+    registry, by_address, plain = {}, {}, {}
     try:
         with open(path, encoding="utf-8-sig", newline="") as fh:
             reader = csv.reader(fh)
@@ -911,8 +931,9 @@ def check_registry(path, rel, f):
         registry[sid] = cells
         address = (cells.get("pdf") or cells.get("url") or "").rstrip("/")
         if address:
-            if address in by_address:
-                f.add("sources", rel, n, f"{sid} has the same address as {by_address[address]}: one row per document.")
+            if _plain_address(address) in plain:
+                f.add("sources", rel, n, f"{sid} has the same address as {plain[_plain_address(address)]}: one row per document.")
+            plain.setdefault(_plain_address(address), sid)
             by_address.setdefault(address, sid)
     for sid, cells in registry.items():
         if cells.get("supersedes") and cells["supersedes"] not in registry:

@@ -7,6 +7,7 @@ status: draft
 last-reviewed: <% tp.date.now("YYYY-MM-DD") %>
 review-due: <% tp.date.now("YYYY-MM-DD", 365) %>
 reviewers: []
+card-icon: ""              # Material Design icon name for this page's card on its section index, e.g. bookshelf (FRONTMATTER.md)
 ---
 <!-- What this resource page collects (a kind of source: libraries, guideline directories, journals) and which Resources pages hold neighbouring kinds.
      Sources unconfirmed because their sites block checks, and what was left out and why. -->

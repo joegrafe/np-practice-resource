@@ -7,6 +7,7 @@ status: draft
 last-reviewed: <% tp.date.now("YYYY-MM-DD") %>
 review-due: <% tp.date.now("YYYY-MM-DD", 365) %>
 reviewers: []
+card-icon: ""              # Material Design icon name for this page's card on the Procedures index, e.g. needle (FRONTMATTER.md)
 aliases: []
 ---
 <!-- Which group of procedures this page covers and what lives on other pages: scope, privileging and courses are on

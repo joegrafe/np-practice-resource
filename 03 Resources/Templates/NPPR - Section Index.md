@@ -7,9 +7,10 @@ status: draft
 last-reviewed: <% tp.date.now("YYYY-MM-DD") %>
 review-due: <% tp.date.now("YYYY-MM-DD", 365) %>
 reviewers: []
+card-icon: ""              # a sub-folder index only: the Material Design icon for its card on the tab's index, which its own pages' cards take too (FRONTMATTER.md)
 ---
 <!-- Section buttons are added automatically by the website build on top-level section pages.
-     Edit them in nppr-website-config/overrides/partials/section-nav.html.
+     Edit them in nppr-website-config/overrides/partials/nppr-sections.html.
      For a sub-folder index, add `section_nav: true` above to show them here too.
      Blocks, in this order (The page standard in NPPR-FRAMEWORK.md): intro line, section search box (tabs with five or more
      pages), In This Section, Also See. The build turns the In This Section list into cards: each page's `card-icon`

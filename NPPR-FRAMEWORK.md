@@ -32,7 +32,7 @@ The recommendation is for NPPR to fill that gap for BC NPs: a curated, dated ind
 
 Three changes get it there:
 
-1. **One structure and one page standard.** Eight top-level sections, a fixed list of body systems, and frontmatter that records each source's publisher, jurisdiction, version and the date it was last checked.
+1. **One structure and one page standard.** Nine top-level sections (Recommended structure), a fixed list of body systems, and a sources registry that records each source's publisher, jurisdiction, version and the date it was last checked.
 2. **An Evidence Pack for each condition.** A page, generated from that frontmatter, that lists the exact current guideline and algorithm PDFs an NP needs to load into Heidi Evidence's My Library or another AI tool, with a manifest showing what is current and what has been superseded.
 3. **Visible currency.** A review date on every page, automated weekly link checks, and a review step on GitHub before clinical pages are published.
 
