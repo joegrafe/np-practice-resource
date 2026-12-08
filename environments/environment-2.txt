@@ -252,6 +252,8 @@ nurses.ab.ca
 obesitycanada.ca
 objectivehealth.ca
 ocpinfo.com
+ohri.ca
+*.ohri.ca
 omdpracticehub.com
 onlinecjc.ca
 ontario.ca
@@ -365,7 +367,6 @@ ucsd.edu
 *.ucsd.edu
 ucsf.edu
 *.ucsf.edu
-unlockfood.ca
 uptodate.com
 uspreventiveservicestaskforce.org
 utah.edu

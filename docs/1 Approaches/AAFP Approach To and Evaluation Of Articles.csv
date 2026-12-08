@@ -23,7 +23,7 @@ heading,subheading,title,url,year,pdf,links,note,keywords,region,only,source
 ,Respiratory,Diagnosis and Management of Sarcoidosis,https://www.aafp.org/afp/2016/0515/p840,2016,,,,,INTL,,
 ,Respiratory,,,,,,,,INTL,,aafp-cap-2016
 ,Respiratory,Diagnosis and Treatment of Obstructive Sleep Apnea in Adults,,,,,,,INTL,,aafp-osa-2016
-,Gastrointestinal and Liver,Acute Abdominal Pain in Adults: Evaluation and Diagnosis,https://www.aafp.org/afp/2023/0600/acute-abdominal-pain-adults,2023,,,,,INTL,,
+,Gastrointestinal and Liver,Acute Abdominal Pain in Adults: Evaluation and Diagnosis,,,,,,,INTL,,aafp-acute-abdominal-pain-2023
 ,Gastrointestinal and Liver,Alcoholic Hepatitis: Diagnosis and Management,https://www.aafp.org/afp/2022/0400/p412,2022,,,,,INTL,,
 ,Gastrointestinal and Liver,Dysphagia: Evaluation and Collaborative Management,https://www.aafp.org/afp/2021/0115/p97,2021,,,,,INTL,,
 ,Gastrointestinal and Liver,Hepatitis C: Diagnosis and Management,https://www.aafp.org/afp/2021/1200/p626,2021,,,,,INTL,,
@@ -93,9 +93,9 @@ heading,subheading,title,url,year,pdf,links,note,keywords,region,only,source
 ,Dermatology,Pruritus: Diagnosis and Management,https://www.aafp.org/afp/2022/0100/p55,2022,,,,,INTL,,
 ,Dermatology,Chronic Wounds: Evaluation and Management,https://www.aafp.org/afp/2020/0201/p159,2020,,,,,INTL,,
 ,Dermatology,Foreign Bodies in the Skin: Evaluation and Management,https://www.aafp.org/afp/2020/0615/p740,2020,,,,,INTL,,
-,Dermatology,Atopic Dermatitis: Diagnosis and Treatment,https://www.aafp.org/afp/2020/0515/p590,2020,,,,,INTL,,
+,Dermatology,Atopic Dermatitis: Diagnosis and Treatment,,,,,,,INTL,,afp-atopic-dermatitis-2020
 ,Dermatology,Basal Cell and Cutaneous Squamous Cell Carcinomas: Diagnosis and Treatment,https://www.aafp.org/afp/2020/0915/p339,2020,,,,,INTL,,
-,Dermatology,Acne Vulgaris: Diagnosis and Treatment,https://www.aafp.org/afp/2019/1015/p475,2019,,,,,INTL,,
+,Dermatology,Acne Vulgaris: Diagnosis and Treatment,,,,,,,INTL,,afp-acne-vulgaris-2019
 ,Dermatology,Venous Ulcers: Diagnosis and Treatment,https://www.aafp.org/afp/2019/0901/p298,2019,,,,,INTL,,
 ,Dermatology,Pityriasis Rosea: Diagnosis and Treatment,https://www.aafp.org/afp/2018/0101/p38,2018,,,,,INTL,,
 ,Dermatology,Annular Lesions: Diagnosis and Treatment,https://www.aafp.org/afp/2018/0901/p283,2018,,,,,INTL,,
@@ -106,7 +106,7 @@ heading,subheading,title,url,year,pdf,links,note,keywords,region,only,source
 ,"Eyes, Ears, Nose and Throat",Tinnitus: Diagnosis and Management,https://www.aafp.org/afp/2021/0601/p663,2021,,,,,INTL,,
 ,"Eyes, Ears, Nose and Throat",Hearing Loss in Adults: Differential Diagnosis and Treatment,https://www.aafp.org/afp/2019/0715/p98,2019,,,,,INTL,,
 ,"Eyes, Ears, Nose and Throat",Cerumen Impaction: Diagnosis and Management,https://www.aafp.org/afp/2018/1015/p525,2018,,,,,INTL,,
-,"Eyes, Ears, Nose and Throat",Evaluation of the Painful Eye,https://www.aafp.org/afp/2016/0615/p991,2016,,,,,INTL,,
+,"Eyes, Ears, Nose and Throat",Evaluation of the Painful Eye,,,,,,,INTL,,afp-painful-eye-2016
 ,Hematology and Oncology,Thrombocytopenia: Evaluation and Management,https://www.aafp.org/afp/2022/0900/thrombocytopenia,2022,,,,,INTL,,
 ,Hematology and Oncology,Splenomegaly: Diagnosis and Management in Adults,https://www.aafp.org/afp/2021/0900/p271,2021,,,,,INTL,,
 ,Hematology and Oncology,Lymphoma: Diagnosis and Treatment,https://www.aafp.org/afp/2020/0101/p34,2020,,,,,INTL,,
