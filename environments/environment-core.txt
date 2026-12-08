@@ -166,7 +166,6 @@ echoontario.ca
 *.echoontario.ca
 eczemahelp.ca
 eczemasociety.ca
-ehealthontario.on.ca
 ehlbc.ca
 emdocs.net
 ementalhealth.ca
@@ -211,7 +210,6 @@ heretohelp.bc.ca
 hign.org
 hopeair.ca
 hopeforwellness.ca
-hqontario.ca
 hres.ca
 *.hres.ca
 hypertension.ca
@@ -231,6 +229,8 @@ ipc.on.ca
 iphcc.ca
 islandhealth.ca
 *.islandhealth.ca
+ismpcanada.ca
+issbc.org
 jaad.org
 jaadinternational.org
 jabfm.org

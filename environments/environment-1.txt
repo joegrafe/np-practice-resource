@@ -27,8 +27,6 @@ athabascau.ca
 auanet.org
 autochart.ai
 *.autochart.ai
-azureedge.net
-*.azureedge.net
 bc-cpc.ca
 bcaafc.com
 bccampus.ca
@@ -174,7 +172,6 @@ hepatology.ca
 heretohelp.bc.ca
 hopeair.ca
 hopeforwellness.ca
-hqontario.ca
 hres.ca
 *.hres.ca
 hypertension.ca
@@ -187,7 +184,7 @@ infoway-inforoute.ca
 interiorhealth.ca
 islandhealth.ca
 *.islandhealth.ca
-ismp-canada.org
+ismpcanada.ca
 issbc.org
 jaad.org
 jamanetwork.com
@@ -199,7 +196,6 @@ kidsnewtocanada.ca
 letstalkperiod.ca
 libguides.com
 *.libguides.com
-liveplanbe.ca
 liver.ca
 longcovidweb.ca
 lookingglassbc.com
@@ -255,8 +251,6 @@ npcircle.ca
 npjournal.org
 nurses.ab.ca
 obesitycanada.ca
-ohri.ca
-*.ohri.ca
 oipc.bc.ca
 oma.org
 onlinecjc.ca
