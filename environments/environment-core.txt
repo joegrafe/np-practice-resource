@@ -230,7 +230,6 @@ iphcc.ca
 islandhealth.ca
 *.islandhealth.ca
 ismpcanada.ca
-issbc.org
 jaad.org
 jaadinternational.org
 jabfm.org
@@ -292,6 +291,7 @@ ontariomidwives.ca
 ontariorenalnetwork.ca
 ontariorheum.ca
 ophthalmology.ca
+optionsforsexualhealth.org
 optometrists.ca
 osteopathic.org
 *.osteopathic.org
