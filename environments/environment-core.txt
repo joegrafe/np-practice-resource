@@ -11,6 +11,8 @@ acneandrosacea.ca
 acog.org
 actioncanadashr.org
 ahajournals.org
+ahrq.gov
+*.ahrq.gov
 aidecanada.ca
 ajkd.org
 albertadoctors.org
@@ -297,7 +299,6 @@ osteopathic.org
 *.osteopathic.org
 osteoporosis.ca
 osteostrategy.on.ca
-otn.ca
 oup.com
 *.oup.com
 painbc.ca
@@ -376,7 +377,6 @@ ucsf.edu
 *.ucsf.edu
 uhn.ca
 uptodate.com
-uspreventiveservicestaskforce.org
 utah.edu
 *.utah.edu
 utoronto.ca
