@@ -1,11 +1,11 @@
 domain,environment,links,regions,unopened,hosts
 cmaj.ca,core 1 2,1014,CA:999 ?:13 md:2,yes,www.cmaj.ca
-gov.bc.ca,core 1 2,988,BC:563 ?:377 CA:41 ON:4 INTL:2 md:1,yes,engage.gov.bc.ca pharmacareformularysearch.gov.bc.ca pharmanetenrolment.gov.bc.ca www.bclaws.gov.bc.ca www2.gov.bc.ca
+gov.bc.ca,core 1 2,988,BC:563 ?:377 CA:41 ON:4 INTL:2 md:1,yes,engage.gov.bc.ca pharmanetenrolment.gov.bc.ca www.bclaws.gov.bc.ca www2.gov.bc.ca
 pedscases.com,core 1 2,491,CA:488 md:3,yes,pedscases.com www.pedscases.com
 aafp.org,core 1 2,367,INTL:352 ?:14 md:1,yes,www.aafp.org
 ucalgary.ca,core 1 2,361,CA:356 md:5,yes,blackbook.ucalgary.ca calgaryguide.ucalgary.ca
 cfp.ca,core 1 2,281,CA:271 ?:8 md:2,yes,www.cfp.ca
-ontariohealth.ca,core 1 2,265,ON:179 ?:84 md:2,yes,ontariohealth.ca www.ontariohealth.ca
+ontariohealth.ca,core 1 2,267,ON:181 ?:84 md:2,yes,ontariohealth.ca www.ontariohealth.ca
 healthlinkbc.ca,core 1 2,224,BC:210 ?:14,,www.healthlinkbc.ca
 trekk.ca,core 1 2,214,CA:199 ?:13 md:2,yes,cms.trekk.ca trekk.ca
 dermnetnz.org,core 1 2,201,INTL:187 ?:14,,dermnetnz.org
@@ -17,7 +17,7 @@ bccnm.ca,core 1 2,97,BC:87 ?:9 md:1,yes,bccnm.ca public.bccnm.ca www.bccnm.ca
 cfpclearn.ca,core 1 2,97,CA:88 ?:8 md:1,,cfpclearn.ca
 diabetes.ca,core 1 2,84,CA:48 ?:36,yes,diabetes.ca www.diabetes.ca
 mcgill.ca,core 1 2,79,CA:74 md:4 ?:1,,mjm.mcgill.ca
-albertahealthservices.ca,core 1 2,71,AB:51 ?:13 CA:7,,onecarepath.albertahealthservices.ca www.albertahealthservices.ca
+albertahealthservices.ca,core 1 2,71,AB:51 ?:13 CA:7,yes,onecarepath.albertahealthservices.ca www.albertahealthservices.ca
 bccsu.ca,core 1 2,66,BC:42 ?:24,,www.bccsu.ca
 mdcalc.com,core 1 2,63,INTL:63,yes,www.mdcalc.com
 canada.ca,core 1 2,57,CA:40 ?:17,,health-products.canada.ca recalls-rappels.canada.ca www.canada.ca
@@ -168,6 +168,7 @@ recmap.org,core 1,3,CA:3,,can-pcc.recmap.org
 scribeberry.com,core 1,3,BC:2 CA:1,,help.scribeberry.com scribeberry.com www.scribeberry.com
 ubcplastics.ca,core 1,3,BC:3,,www.ubcplastics.ca
 abortioncarecanada.ca,core 1,2,CA:2,,abortioncarecanada.ca
+ahrq.gov,core 2,2,INTL:1 ?:1,,uspstf.ahrq.gov
 albertadoctors.org,core 1,2,AB:2,,www.albertadoctors.org
 antibioticwise.ca,core 1,2,BC:1 ?:1,,antibioticwise.ca
 asia-spinalinjury.org,core 2,2,INTL:2,,asia-spinalinjury.org
@@ -208,7 +209,6 @@ oipc.bc.ca,core 1,2,BC:2,,www.oipc.bc.ca
 ontariorheum.ca,core 2,2,ON:2,,ontariorheum.ca
 osteopathic.org,core 2,2,INTL:2,,thedo.osteopathic.org
 osteostrategy.on.ca,core 2,2,ON:2,,osteostrategy.on.ca
-otn.ca,core 2,2,ON:2,,otn.ca
 phqscreeners.com,core 2,2,INTL:2,yes,www.phqscreeners.com
 physio-pedia.com,core 1 2,2,INTL:2,yes,www.physio-pedia.com
 rainbowhealthontario.ca,core 1,2,CA:2,,www.rainbowhealthontario.ca
@@ -219,7 +219,6 @@ stfm.org,core 2,2,INTL:2,,stfm.org
 tandfonline.com,core 2,2,CA:1 ?:1,yes,www.tandfonline.com
 tripdatabase.com,core 2,2,INTL:1 md:1,,www.tripdatabase.com
 uhn.ca,core 1,2,CA:2,,uhn.ca www.uhn.ca
-uspreventiveservicestaskforce.org,core 2,2,INTL:1 ?:1,,www.uspreventiveservicestaskforce.org
 virtualhospice.ca,core 1,2,CA:2,,www.virtualhospice.ca
 youtu.be,core 2,2,INTL:2,,youtu.be
 aamc.org,core 2,1,INTL:1,,students-residents.aamc.org
@@ -451,6 +450,7 @@ paincanada.ca,2,0,previous:1,,
 pediatricpalliativecare.ca,2,0,previous:1,,
 specialistlink.ca,2,0,previous:1,,
 thelungcentre.ca,2,0,previous:1,,
+uspreventiveservicestaskforce.org,2,0,previous:1,,
 app.magicapp.org,2,0,previous:1,,
 bjsm.bmj.com,2,0,previous:1,,
 cjrm.srpc.ca,2,0,previous:1,,
@@ -461,5 +461,5 @@ dietitians.ca,2,0,previous:1,,
 frax.shef.ac.uk,2,0,previous:1,,
 rch.org.au,2,0,previous:1,,
 shop.healthcarebc.ca,2,0,previous:1,,
-stanford25.org,2,0,previous:1,,
+stanford25.org,-,0,previous:1,,
 unlockfood.ca,-,0,previous:1,,

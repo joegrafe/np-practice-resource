@@ -8,6 +8,8 @@ accessalliance.ca
 acneandrosacea.ca
 acog.org
 ahajournals.org
+ahrq.gov
+*.ahrq.gov
 ajkd.org
 albertahealthservices.ca
 *.albertahealthservices.ca
@@ -275,7 +277,6 @@ osteopathic.org
 *.osteopathic.org
 osteoporosis.ca
 osteostrategy.on.ca
-otn.ca
 oup.com
 *.oup.com
 ox.ac.uk
@@ -335,7 +336,6 @@ springer.com
 *.springer.com
 stanford.edu
 *.stanford.edu
-stanford25.org
 stethopedia.ca
 stfm.org
 strokebestpractices.ca
