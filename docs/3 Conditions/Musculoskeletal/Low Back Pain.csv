@@ -34,7 +34,7 @@ Prescribing,,,RxFiles: Pain Book,,,,,NSAID and opioid comparisons and pain chart
 Advice and Referral,,,RACE - Rapid Access to Consultative Expertise,,,,,"telephone and app advice from BC specialists for family physicians, nurse practitioners and midwives",spine,BC,yes,race-connect
 Advice and Referral,,,Pathways BC - Physical Medicine & Rehabilitation,https://pathwaysbc.ca/specialties/29,,,[Orthopedics](https://pathwaysbc.ca/specialties/1),"login; specialists and clinics, with referral details","Pathways, Physical Medicine & Rehabilitation, Orthopedics",BC,yes,pathways-bc
 Advice and Referral,,,Ontario eConsult (OTNhub),,,,,"specialist advice for Ontario physicians and nurse practitioners, usually without a patient referral",eConsult Ontario,ON,yes,ontario-econsult
-Advice and Referral,,,HealthLink BC 8-1-1 - Qualified Exercise Professional,https://www.healthlinkbc.ca/health-services/healthlink-bc-811-services,,,,"free phone advice on physical activity, including for back pain",exercise physiotherapy,BC,yes,
+Advice and Referral,,,HealthLink BC 8-1-1 - Qualified Exercise Professional,,,,,"free phone advice on physical activity, including for back pain",exercise physiotherapy,BC,yes,healthlinkbc-811-dietitian
 Patient Resources,,,HealthLink BC - Low Back Pain,,,,[Exercises to Reduce Pain](https://www.healthlinkbc.ca/healthy-eating-physical-activity/conditions/low-back-pain-exercises-reduce-pain),,,BC,,healthlinkbc-low-back-pain
 Patient Resources,,,,,,,,free phone support for people living with pain,,BC,yes,pain-bc-pain-support-line
 Patient Resources,,,Choosing Wisely Canada - Imaging Tests for Lower Back Pain: When you need them and when you don't,,,,,,imaging,CA,,cwc-imaging-low-back-pain

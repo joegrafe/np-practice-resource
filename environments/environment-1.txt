@@ -51,8 +51,6 @@ bcwomens.ca
 biomedcentral.com
 *.biomedcentral.com
 bleedingdisorderscanada.ca
-blood.ca
-*.blood.ca
 bmj.com
 *.bmj.com
 bouncebackbc.ca

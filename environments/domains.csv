@@ -6,7 +6,7 @@ aafp.org,core 1 2,367,INTL:352 ?:14 md:1,yes,www.aafp.org
 ucalgary.ca,core 1 2,361,CA:356 md:5,yes,blackbook.ucalgary.ca calgaryguide.ucalgary.ca
 cfp.ca,core 1 2,281,CA:271 ?:8 md:2,yes,www.cfp.ca
 ontariohealth.ca,core 1 2,267,ON:181 ?:84 md:2,yes,ontariohealth.ca www.ontariohealth.ca
-healthlinkbc.ca,core 1 2,224,BC:210 ?:14,,www.healthlinkbc.ca
+healthlinkbc.ca,core 1 2,223,BC:209 ?:14,,www.healthlinkbc.ca
 trekk.ca,core 1 2,214,CA:199 ?:13 md:2,yes,cms.trekk.ca trekk.ca
 dermnetnz.org,core 1 2,201,INTL:187 ?:14,,dermnetnz.org
 pathwaysbc.ca,core 1 2,152,BC:150 md:2,yes,pathwaysbc.ca
@@ -245,7 +245,7 @@ bcinhalers.ca,core 1,1,BC:1,,www.bcinhalers.ca
 bcruralhealth.org,core 1,1,BC:1,,bcruralhealth.org
 blackandbrownskin.co.uk,core 2,1,INTL:1,,www.blackandbrownskin.co.uk
 bleedingdisorderscanada.ca,core 1,1,CA:1,,bleedingdisorderscanada.ca
-blood.ca,core 1,1,CA:1,,profedu.blood.ca
+blood.ca,core 2,1,CA:1,yes,profedu.blood.ca
 bmj.com,core 1 2,1,INTL:1,yes,bestpractice.bmj.com bjsm.bmj.com www.bmj.com
 bouncebackbc.ca,core 1,1,BC:1,,www.bouncebackbc.ca
 box.com,core 2,1,INTL:1,,impacttest.app.box.com
@@ -459,7 +459,7 @@ csaci.ca,2,0,previous:1,,
 cssrs.columbia.edu,2,0,previous:1,,
 dietitians.ca,2,0,previous:1,,
 frax.shef.ac.uk,2,0,previous:1,,
-rch.org.au,2,0,previous:1,,
-shop.healthcarebc.ca,2,0,previous:1,,
+rch.org.au,-,0,previous:1,,
+shop.healthcarebc.ca,-,0,previous:1,,
 stanford25.org,-,0,previous:1,,
 unlockfood.ca,-,0,previous:1,,
