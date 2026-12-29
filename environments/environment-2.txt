@@ -46,6 +46,8 @@ biomedcentral.com
 *.biomedcentral.com
 bjsm.bmj.com
 blackandbrownskin.co.uk
+blood.ca
+*.blood.ca
 bmj.com
 *.bmj.com
 box.com
@@ -313,7 +315,6 @@ queensu.ca
 raceconnect.ca
 radiopaedia.org
 rccbc.ca
-rch.org.au
 reproductivementalhealth.ca
 resus.org.uk
 rheum.ca
@@ -328,7 +329,6 @@ saskoer.ca
 sciencedirect.com
 sexandu.ca
 sexualhealthontario.ca
-shop.healthcarebc.ca
 sogc.org
 *.sogc.org
 specialistlink.ca
